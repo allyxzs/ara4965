@@ -1,0 +1,33 @@
+{
+ "n": 4965,
+ "name": "Creative Packaging Planner",
+ "function": "Local creative packaging planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#ff6e6e",
+ "layout": "lamp",
+ "port": 49650,
+ "defaults": [
+  26.0,
+  6.5,
+  1.0,
+  9.0
+ ],
+ "result": [
+  19.5,
+  2.17,
+  15.5,
+  25.0
+ ],
+ "inputs": [
+  "Planned packaging pieces",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 18 L100 38 v44 L60 102 L20 82 V38 Z M20 38 L60 58 L100 38 M60 58 v44\" fill=\"none\" stroke=\"#ff6e6e\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
